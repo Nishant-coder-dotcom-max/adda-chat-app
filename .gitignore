@@ -1,0 +1,40 @@
+# Backend
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/bin/
+backend/.idea/
+backend/*.iml
+backend/*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.log
+
+# Database
+*.sql.bak
+database-backup/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+.gradle/
+.env
+.env.local
+*.pem
+*.key

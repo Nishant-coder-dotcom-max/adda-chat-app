@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: adda-backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/adda_db
+    username: root
+    password: nishant5823
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
+    show-sql: false
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+jwt:
+  secret: "YourVeryLongSecretKeyForJWTTokenGenerationAndValidationKeepItSafeAndSecure12345"
+  expiration: 86400000 # 24 hours in milliseconds
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+logging:
+  level:
+    root: INFO
+    com.adda: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
